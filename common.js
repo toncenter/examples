@@ -21,8 +21,8 @@ const createKeyPair = async () => {
     /** @type {nacl.SignKeyPair} */
     const keyPair = TonWeb.utils.nacl.sign.keyPair.fromSeed(seed);
 
-    console.log(TonWeb.utils.bytesToHex(keyPair.publicKey));
-    console.log(TonWeb.utils.bytesToHex(keyPair.secretKey));
+    console.log("(1) Public key: ", TonWeb.utils.bytesToHex(keyPair.publicKey));
+    console.log("(1) Secret key: ", TonWeb.utils.bytesToHex(keyPair.secretKey));
 
     // or
     // 2. Generate new random key pair directly.
@@ -31,8 +31,8 @@ const createKeyPair = async () => {
     /** @type {nacl.SignKeyPair} */
     const keyPair2 = TonWeb.utils.nacl.sign.keyPair();
 
-    console.log(TonWeb.utils.bytesToHex(keyPair2.publicKey));
-    console.log(TonWeb.utils.bytesToHex(keyPair2.secretKey));
+    console.log("(2) Public key: ", TonWeb.utils.bytesToHex(keyPair2.publicKey));
+    console.log("(2) Secret key: ", TonWeb.utils.bytesToHex(keyPair2.secretKey));
 
 }
 
